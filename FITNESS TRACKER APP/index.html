@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fitness Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🏋️ Fitness Tracker</h1>
+
+        <!-- Add Activity -->
+        <div class="card">
+            <h2>Add Activity</h2>
+            <input type="text" id="activityName" placeholder="Workout (e.g., Running)">
+            <input type="number" id="duration" placeholder="Duration (minutes)">
+            <input type="number" id="calories" placeholder="Calories Burned">
+            <button onclick="addActivity()">Add Activity</button>
+        </div>
+
+        <!-- Summary -->
+        <div class="card summary">
+            <h2>Dashboard</h2>
+            <p>Total Activities: <span id="totalActivities">0</span></p>
+            <p>Total Calories Burned: <span id="totalCalories">0</span></p>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+        </div>
+
+        <!-- Activity List -->
+        <div class="card">
+            <h2>Activity History</h2>
+            <ul id="activityList"></ul>
+        </div>
+
+        <!-- Chart -->
+        <div class="card">
+            <h2>Calories Overview</h2>
+            <canvas id="calorieChart"></canvas>
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>

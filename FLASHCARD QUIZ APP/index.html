@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard Quiz App</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <h1>Flashcard Quiz App</h1>
+
+    <!-- NEW FLIP CARD SECTION -->
+    <div class="card-container">
+        <div class="card" id="card">
+            <div class="card-face front">
+                <p id="questionText"></p>
+            </div>
+            <div class="card-face back">
+                <p id="answerText"></p>
+            </div>
+        </div>
+    </div>
+
+    <button id="showAnswerBtn">Flip Card</button>
+    <p id="progress"></p>
+
+    <div class="navigation">
+        <button id="prevBtn">Previous</button>
+        <span id="counter"></span>
+        <button id="nextBtn">Next</button>
+    </div>
+
+    <div class="form-section">
+        <h3>Add / Edit Flashcard</h3>
+        <input type="text" id="questionInput" placeholder="Enter Question">
+        <input type="text" id="answerInput" placeholder="Enter Answer">
+        <button id="saveBtn">Save Card</button>
+        <button id="deleteBtn" class="danger">Delete Current</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

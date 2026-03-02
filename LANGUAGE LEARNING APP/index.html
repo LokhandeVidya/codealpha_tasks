@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Language Learning App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🌍 Language Learning App</h1>
+
+        <!-- Mode Switch -->
+        <div class="mode-buttons">
+            <button onclick="showFlashcards()">Flashcards</button>
+            <button onclick="startQuiz()">Quiz Mode</button>
+        </div>
+
+        <!-- Flashcard Section -->
+        <div id="flashcardSection" class="card-container">
+            <div class="card" id="card">
+                <div class="card-face front" id="wordText"></div>
+                <div class="card-face back" id="meaningText"></div>
+            </div>
+            <button onclick="flipCard()">Flip</button>
+            <div class="navigation">
+                <button onclick="prevCard()">Previous</button>
+                <span id="progress"></span>
+                <button onclick="nextCard()">Next</button>
+            </div>
+        </div>
+
+        <!-- Quiz Section -->
+        <div id="quizSection" class="quiz hidden">
+            <h2 id="quizQuestion"></h2>
+            <div id="options"></div>
+            <p id="score"></p>
+            <button onclick="nextQuizQuestion()">Next Question</button>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
